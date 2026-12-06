@@ -45,8 +45,7 @@ It integrates structural stability, flexibility, compactness, hydrogen-bonding, 
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone [https://github.com/rmrumesh-s/Amyloid-Beta-Peptide-binder-Trajectory-Analysis/tree/main]
 
 # 2. Create and activate a dedicated environment
 conda create -n ab42md python=3.11 -y
@@ -60,8 +59,7 @@ pip install freesasa
 
 ### Option 2 :Using pip (Virtual Environment)
 # 1. Clone the repository
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone [https://github.com/rmrumesh-s/Amyloid-Beta-Peptide-binder-Trajectory-Analysis/tree/main]
 
 # 2. Create and activate a virtual environment
 python -m venv venv
